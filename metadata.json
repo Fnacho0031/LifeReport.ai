@@ -1,0 +1,7 @@
+{
+  "name": "LifeReport AI - All-in-One Annual Summary",
+  "description": "Transform scattered app year-end reports (NetEase, Taobao, Meituan) into a single, beautifully designed AI-powered life ingredient report.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
